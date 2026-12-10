@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gráfico de navegación: las pantallas (destinos) de la app.
+     No hay acciones: el menú lateral navega directamente a cada destino -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioFragment">
+
+    <!-- android:label es el título que mostrará la barra de la app -->
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="es.iesoretania.navigationdrawer.InicioFragment"
+        android:label="@string/inicio"
+        tools:layout="@layout/fragment_inicio" />
+
+    <fragment
+        android:id="@+id/galeriaFragment"
+        android:name="es.iesoretania.navigationdrawer.GaleriaFragment"
+        android:label="@string/galeria"
+        tools:layout="@layout/fragment_galeria" />
+
+    <fragment
+        android:id="@+id/ajustesFragment"
+        android:name="es.iesoretania.navigationdrawer.AjustesFragment"
+        android:label="@string/ajustes"
+        tools:layout="@layout/fragment_ajustes" />
+</navigation>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Navigation Drawer</string>
+
+    <!-- Títulos de los destinos: salen en el menú lateral y en la barra de la app -->
+    <string name="inicio">Inicio</string>
+    <string name="galeria">Galería</string>
+    <string name="ajustes">Ajustes</string>
+
+    <!-- Cabecera del menú lateral -->
+    <string name="avatar">Foto del usuario</string>
+    <string name="nombre_usuario">Alumno de 2º DAM</string>
+    <string name="correo_usuario">alumno@iesoretania.es</string>
+
+    <!-- Textos de los fragmentos -->
+    <string name="texto_inicio">Abre el menú con el botón ☰ de la barra o deslizando el dedo desde el borde izquierdo.</string>
+    <string name="texto_galeria">Has llegado a Galería desde el menú lateral. Fíjate en que el elemento aparece marcado.</string>
+    <string name="texto_ajustes">Pantalla de Ajustes. Abre el menú y pulsa el botón Atrás: primero se cierra el menú.</string>
+</resources>

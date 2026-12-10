@@ -1,0 +1,13 @@
+<!-- Icono de la app: un vector sencillo (círculo con el símbolo del menú) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M24,0a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13,16h22v3h-22zM13,22.5h22v3h-22zM13,29h22v3h-22z" />
+</vector>

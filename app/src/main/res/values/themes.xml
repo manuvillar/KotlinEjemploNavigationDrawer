@@ -1,0 +1,6 @@
+<resources>
+    <!-- NoActionBar: el tema no trae barra; usamos nuestra MaterialToolbar -->
+    <style name="Base.Theme.NavigationDrawer" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.NavigationDrawer" parent="Base.Theme.NavigationDrawer" />
+</resources>

@@ -1,0 +1,23 @@
+# Catálogo de versiones: aquí se declaran las librerías y sus versiones UNA sola vez
+[versions]
+agp = "9.5.2"
+coreKtx = "1.17.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+activity = "1.11.0"
+constraintlayout = "2.2.1"
+# NUEVO en este ejemplo: el componente Navigation (igual que en el Tema 5)
+navigation = "2.10.2"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigation" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigation" }
+
+[plugins]
+# AGP 9 trae Kotlin integrado: no hace falta el plugin kotlin-android
+android-application = { id = "com.android.application", version.ref = "agp" }

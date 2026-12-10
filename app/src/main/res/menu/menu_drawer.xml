@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú del Navigation Drawer: un recurso de menú normal (res/menu) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- single: solo un elemento marcado a la vez (el destino actual) -->
+    <group
+        android:id="@+id/grupo_destinos"
+        android:checkableBehavior="single">
+
+        <!-- CLAVE: cada id es EXACTAMENTE el id de un destino del nav_graph.
+             Así Navigation sabe a qué pantalla ir al pulsar cada elemento -->
+        <item
+            android:id="@+id/inicioFragment"
+            android:icon="@drawable/ic_inicio"
+            android:title="@string/inicio" />
+        <item
+            android:id="@+id/galeriaFragment"
+            android:icon="@drawable/ic_galeria"
+            android:title="@string/galeria" />
+        <item
+            android:id="@+id/ajustesFragment"
+            android:icon="@drawable/ic_ajustes"
+            android:title="@string/ajustes" />
+    </group>
+</menu>
